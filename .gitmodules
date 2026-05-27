@@ -1,0 +1,6 @@
+[submodule "esp32-hx711-ble"]
+	path = esp32-hx711-ble
+	url = https://github.com/anirudhk-tech/esp32-hx711-ble.git
+[submodule "hydration-android"]
+	path = hydration-android
+	url = https://github.com/anirudhk-tech/hydration-android.git
